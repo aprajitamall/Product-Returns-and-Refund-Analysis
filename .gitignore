@@ -224,3 +224,5 @@ __marimo__/
 
 data/raw/
 data/clean/
+# Temporary SQLite test databases
+data/*.db
