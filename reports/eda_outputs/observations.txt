@@ -1,0 +1,14 @@
+Most common order status: 'delivered' with 96,478 orders (97.02% of 99,441). Status counts describe orders only; cancelled or unavailable orders are not product returns.
+Busiest purchase month: 2017-11 with 7,544 orders. Monthly range covers 26 calendar months (2016-09 to 2018-10).
+Month 2016-09: data starts 2016-09-04 (possibly partial month).
+Month 2018-10: data ends 2018-10-17 (possibly partial month).
+Category in the most distinct orders: bed_bath_table (9,417 orders). Category with the most products: bed_bath_table (3,029).
+State with the most unique customers: SP (40,302 state-level count, 41.92% of the 96,136 state-level total).
+39 customer_unique_id values appear in more than one state. State counts are not mutually exclusive: they add up to 96,136, while overall unique customers are 96,096. Percentages use the state-level total as denominator.
+Most frequent payment type: credit_card (73.92% of payment rows). Payments are order-level, and one order can have several payment rows.
+Item price: median 74.99, mean 120.65, maximum 6735.00, skewness 7.92.
+Freight value: median 16.26, mean 19.99, 383 lines with zero freight.
+9,803 orders have more than one item line (9.9% of orders).
+Of 98,665 orders with both items and payments, 98,284 have a total payment equal to price + freight (within 0.01); payment is higher for 291 and lower for 90. Item price and payment value are different measures.
+Strongest Spearman correlation at item level: product_length_cm vs product_width_cm = 0.63. Correlation does not show cause.
+Strongest Spearman correlation at order level: items_price vs total_payment = 0.99. Correlation does not show cause.

@@ -1,0 +1,2 @@
+orders_total,orders_without_items,orders_without_payments,orders_compared,payment_equals_price_plus_freight (within 0.01),payment_higher,payment_lower,difference_min,difference_median,difference_max
+99441,775,1,98665,98284,291,90,-51.62,0.0,182.81

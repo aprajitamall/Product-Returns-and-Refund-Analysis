@@ -1,0 +1,8 @@
+,price,freight_value,product_weight_g,product_length_cm,product_height_cm,product_width_cm,product_photos_qty
+price,1.0,0.4142,0.3388,0.1458,0.2236,0.1725,0.0518
+freight_value,0.4142,1.0,0.6104,0.3091,0.3918,0.3238,0.0223
+product_weight_g,0.3388,0.6104,1.0,0.4609,0.5833,0.5066,0.0227
+product_length_cm,0.1458,0.3091,0.4609,1.0,0.1929,0.5325,0.0475
+product_height_cm,0.2236,0.3918,0.5833,0.1929,1.0,0.2812,-0.0334
+product_width_cm,0.1725,0.3238,0.5066,0.5325,0.2812,1.0,0.0104
+product_photos_qty,0.0518,0.0223,0.0227,0.0475,-0.0334,0.0104,1.0

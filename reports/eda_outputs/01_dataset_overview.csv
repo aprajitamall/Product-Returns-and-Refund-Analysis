@@ -1,0 +1,7 @@
+table,rows,columns,memory_mb
+customers,99441,5,12.07
+orders,99441,8,13.62
+order_items,112650,7,17.12
+payments,103886,5,8.5
+products,32951,10,4.6
+category_translation,71,2,0.0

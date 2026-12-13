@@ -1,0 +1,69 @@
+kind,check,expected,actual,result
+reference,row count: customers,99441,99441,MATCH
+reference,row count: orders,99441,99441,MATCH
+reference,row count: order_items,112650,112650,MATCH
+reference,row count: payments,103886,103886,MATCH
+reference,row count: products,32951,32951,MATCH
+reference,row count: category_translation,71,71,MATCH
+integrity,duplicate full rows: customers,0,0,PASS
+integrity,duplicate full rows: orders,0,0,PASS
+integrity,duplicate full rows: order_items,0,0,PASS
+integrity,duplicate full rows: payments,0,0,PASS
+integrity,duplicate full rows: products,0,0,PASS
+integrity,duplicate full rows: category_translation,0,0,PASS
+integrity,duplicate keys: customers.customer_id,0,0,PASS
+integrity,duplicate keys: orders.order_id,0,0,PASS
+integrity,duplicate keys: products.product_id,0,0,PASS
+integrity,"duplicate keys: order_items (order_id, order_item_id)",0,0,PASS
+integrity,"duplicate keys: payments (order_id, payment_sequential)",0,0,PASS
+integrity,orphan rows: orders.customer_id -> customers,0,0,PASS
+integrity,orphan rows: order_items.order_id -> orders,0,0,PASS
+integrity,orphan rows: order_items.product_id -> products,0,0,PASS
+integrity,orphan rows: payments.order_id -> orders,0,0,PASS
+integrity,negative values: order_items.price,0,0,PASS
+integrity,negative values: order_items.freight_value,0,0,PASS
+integrity,negative values: payments.payment_value,0,0,PASS
+integrity,price is positive (needed for freight/price ratio),0,0,PASS
+integrity,orders without a purchase timestamp,0,0,PASS
+reference,missing values: orders.order_approved_at,160,160,MATCH
+reference,missing values: orders.order_delivered_carrier_date,1783,1783,MATCH
+reference,missing values: orders.order_delivered_customer_date,2965,2965,MATCH
+reference,missing values: products.product_category_name,610,610,MATCH
+reference,missing values: products.product_name_lenght,610,610,MATCH
+reference,missing values: products.product_description_lenght,610,610,MATCH
+reference,missing values: products.product_photos_qty,610,610,MATCH
+reference,missing values: products.product_weight_g,2,2,MATCH
+reference,missing values: products.product_length_cm,2,2,MATCH
+reference,missing values: products.product_height_cm,2,2,MATCH
+reference,missing values: products.product_width_cm,2,2,MATCH
+integrity,no row multiplication: order-level rows = orders,99441,99441,PASS
+integrity,item lines survive aggregation,112650,112650,PASS
+integrity,payment rows survive aggregation,103886,103886,PASS
+integrity,sum of price unchanged after aggregation,13591643.7,13591643.7,PASS
+integrity,sum of freight unchanged after aggregation,2251909.54,2251909.54,PASS
+integrity,sum of payment_value unchanged after aggregation,16008872.12,16008872.12,PASS
+integrity,missing-date table: orders add up to all orders,99441,99441,PASS
+integrity,missing-date table: order_approved_at adds up,160,160,PASS
+integrity,missing-date table: order_delivered_carrier_date adds up,1783,1783,PASS
+integrity,missing-date table: order_delivered_customer_date adds up,2965,2965,PASS
+integrity,missing-date table: order_estimated_delivery_date adds up,0,0,PASS
+integrity,status counts add up to all orders,99441,99441,PASS
+reference,orders with status 'delivered',96478,96478,MATCH
+reference,orders with status 'shipped',1107,1107,MATCH
+reference,orders with status 'canceled',625,625,MATCH
+reference,orders with status 'unavailable',609,609,MATCH
+reference,orders with status 'invoiced',314,314,MATCH
+integrity,monthly counts add up to all orders,99441,99441,PASS
+reference,orders purchased in 2016,329,329,MATCH
+reference,orders purchased in 2017,45101,45101,MATCH
+reference,orders purchased in 2018,54011,54011,MATCH
+integrity,products unchanged after category join,32951,32951,PASS
+reference,products without an English category name,623,623,MATCH
+integrity,order-item lines unchanged after category join,112650,112650,PASS
+integrity,every item line has a category label,0,0,PASS
+integrity,category product counts add up to all products,32951,32951,PASS
+integrity,category item lines add up to all item lines,112650,112650,PASS
+integrity,orders by state add up to all orders,99441,99441,PASS
+integrity,state-level unique customers = sum of states per customer,96136,96136,PASS
+info,customer_unique_id values appearing in more than one state,,39,INFO
+integrity,payment type rows add up to all payments,103886,103886,PASS

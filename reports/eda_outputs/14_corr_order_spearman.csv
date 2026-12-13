@@ -1,0 +1,5 @@
+,item_lines,items_price,items_freight,total_payment
+item_lines,1.0,0.1767,0.377,0.2214
+items_price,0.1767,1.0,0.4691,0.9897
+items_freight,0.377,0.4691,1.0,0.5664
+total_payment,0.2214,0.9897,0.5664,1.0

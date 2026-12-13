@@ -1,0 +1,7 @@
+entity,distinct
+orders (order_id),99441
+customer records (customer_id),99441
+unique customers (customer_unique_id),96096
+products (product_id),32951
+sellers (seller_id),3095
+order-item lines,112650

@@ -1,0 +1,10 @@
+order_status,orders,order_approved_at_missing,order_approved_at_missing_pct,order_delivered_carrier_date_missing,order_delivered_carrier_date_missing_pct,order_delivered_customer_date_missing,order_delivered_customer_date_missing_pct,order_estimated_delivery_date_missing,order_estimated_delivery_date_missing_pct
+delivered,96478,14,0.01,2,0.0,8,0.01,0,0.0
+shipped,1107,0,0.0,0,0.0,1107,100.0,0,0.0
+canceled,625,141,22.56,550,88.0,619,99.04,0,0.0
+unavailable,609,0,0.0,609,100.0,609,100.0,0,0.0
+invoiced,314,0,0.0,314,100.0,314,100.0,0,0.0
+processing,301,0,0.0,301,100.0,301,100.0,0,0.0
+created,5,5,100.0,5,100.0,5,100.0,0,0.0
+approved,2,0,0.0,2,100.0,2,100.0,0,0.0
+ALL ORDERS,99441,160,0.16,1783,1.79,2965,2.98,0,0.0

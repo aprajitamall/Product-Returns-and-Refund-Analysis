@@ -1,0 +1,2 @@
+overall_unique_customers,sum_of_state_level_unique_customers,customers_in_more_than_one_state,extra_counts_from_overlap,counts_are_mutually_exclusive,counting_method,percentage_denominator
+96096,96136,39,40,False,A customer_unique_id is counted once in every state where it appears. State counts are NOT mutually exclusive and add up to more than the overall unique customers.,pct_of_state_level_total = state count / sum of state-level counts (not / overall unique customers)
