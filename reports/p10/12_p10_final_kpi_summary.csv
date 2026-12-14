@@ -1,0 +1,22 @@
+metric,value
+Project,Product Returns and Refund Analysis
+Dataset,Olist Brazilian E-Commerce Public Dataset
+Synthetic data disclosure,All return and refund records are synthetic
+Detailed analysis scenario,Base 6%
+Eligible orders,96281
+Eligible item lines,109950
+First-return item lines,6597
+Total return records,6861
+Accepted return outcomes,4803
+Rejected return outcomes,1372
+Undecided return outcomes,686
+Unique refund transactions,4803
+Refund attempts,4929
+Processed refund amount (R$),285673.46
+Pending refund amount (R$),303779.88
+Failed attempt amount (R$),20401.56
+Unknown category return records,104
+Monthly return records,6861
+Low scenario records,3424
+Base scenario records,6861
+High scenario records,11437

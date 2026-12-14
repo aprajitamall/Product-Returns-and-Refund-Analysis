@@ -1,0 +1,79 @@
+{
+  "project": "Product Returns and Refund Analysis",
+  "data_source": "synthetic",
+  "random_seed": 42,
+  "scenarios": {
+    "return_line_rates": [
+      0.03,
+      0.06,
+      0.1
+    ],
+    "nested_scenarios": true,
+    "selection_method": "weighted_sampling_without_replacement"
+  },
+  "eligibility": {
+    "required_order_status": "delivered",
+    "return_window_days": 30,
+    "minimum_allocated_line_payment_cents": 3,
+    "exclude_date_anomalies": true,
+    "require_delivery_date": true
+  },
+  "quantity_assumptions": {
+    "multi_quantity_share": 0.05,
+    "quantity_3_share_of_multi": 0.25,
+    "max_returns_per_line": 3
+  },
+  "return_generation": {
+    "partial_return_share": 0.2,
+    "repeat_return_share": 0.1,
+    "minimum_days_between_returns": 1,
+    "return_lag_days": {
+      "1-3": 0.2,
+      "4-7": 0.3,
+      "8-14": 0.3,
+      "15-30": 0.2
+    },
+    "reasons": {
+      "defective_product": 0.2,
+      "damaged_in_transit": 0.15,
+      "wrong_item_received": 0.15,
+      "not_as_described": 0.15,
+      "changed_mind": 0.2,
+      "late_delivery": 0.1,
+      "other": 0.05
+    },
+    "outcomes": {
+      "accepted": 0.7,
+      "rejected": 0.2,
+      "not_yet_decided": 0.1
+    }
+  },
+  "refund_generation": {
+    "maximum_refund_lag_days": 14,
+    "partial_refund_share": 0.2,
+    "partial_refund_min_fraction": 0.2,
+    "partial_refund_max_fraction": 0.95,
+    "failed_transaction_share": 0.03,
+    "retry_share_of_failed": 0.9,
+    "maximum_attempts_per_transaction": 2,
+    "received_share": 0.5,
+    "transaction_split_shares": {
+      "1": 0.89,
+      "2": 0.1,
+      "3": 0.01
+    }
+  },
+  "product_propensity": {
+    "distribution": "gamma",
+    "shape": 2.0,
+    "scale": 0.2,
+    "maximum_weight": 5.0
+  },
+  "output": {
+    "directory": "data/synthetic",
+    "write_scenario_csvs": true,
+    "write_manifest": true,
+    "write_validation_report": true,
+    "insert_into_database": false
+  }
+}

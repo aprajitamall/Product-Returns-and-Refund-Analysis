@@ -1,0 +1,4 @@
+generated_return_records,refund_attempt_records,refund_transactions,return_line_rate,scenario,selected_first_return_lines,validation,return_rate_percent
+3424,2452,2396,0.03,low_3pct,3299,passed,3.0
+6861,4929,4803,0.06,base_6pct,6597,passed,6.0
+11437,8203,8005,0.1,high_10pct,10995,passed,10.0

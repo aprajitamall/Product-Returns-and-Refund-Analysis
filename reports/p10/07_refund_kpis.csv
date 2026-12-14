@@ -1,0 +1,9 @@
+metric,value
+Total refund attempts,4929.0
+Unique refund transactions,4803.0
+Processed refund attempts,2411.0
+Pending refund attempts,2370.0
+Failed refund attempts,148.0
+Successfully processed amount (R$),285673.46
+Pending amount (R$),303779.88
+Failed attempt amount (R$),20401.56

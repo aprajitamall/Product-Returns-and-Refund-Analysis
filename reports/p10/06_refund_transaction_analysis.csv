@@ -1,0 +1,4 @@
+final_status,transactions,committed_cents,committed_amount
+failed,22,0,0.0
+pending,2370,30377988,303779.88
+processed,2411,28567346,285673.46
