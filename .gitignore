@@ -227,3 +227,4 @@ data/clean/
 # Temporary SQLite test databases
 data/*.db
 data/synthetic/
+data/powerbi/
